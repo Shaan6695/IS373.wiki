@@ -2,7 +2,7 @@
 As a user I want to be able to register and login to the system
 
 ## Epic : User Registration
-- Develop a way for users to register to the site
+- As a user I want to be able to register
 
 ### Story : Registration Page
 - As a user, I want to be brought to the registration page to create an account
@@ -16,7 +16,7 @@ Acceptance Criteria :
 - The signup button is pressed once the user has entered all of their information correctly and they have successfully registered their account. 
 
 ## Epic : User Login
-- Develop a way for users to login to the site
+- As a user, I want to login
 
 ### Story : Login Page
 - As a user, I want to be able to login to the site once I have already been registered
