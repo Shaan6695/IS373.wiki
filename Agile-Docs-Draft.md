@@ -1,5 +1,5 @@
 # Initiative - 
-The initiative is to setup user registration and login for our website
+As a user I want to be able to register and login to the system
 
 ## Epic : User Registration
 - Develop a way for users to register to the site
