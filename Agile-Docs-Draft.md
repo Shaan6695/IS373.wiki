@@ -28,19 +28,19 @@ Acceptance Criteria :
 - The user will be able to click on the reset password button if they forgot their password
 - The login button will direct the user to the site if all the correct login credentials were entered. 
 
-### Story : 
+### Story : Reset Password
 - As a user, I want to be able to reset my password
 
-Acceptance Criteria : Reset Password
+Acceptance Criteria : 
 - The user is brought to the reset password page
 - There is a field to enter their email they registered with 
 - The email will be sent to the user with instructions on how to reset their password
 - Their new password must meet the requirements (password length, characters and #'s, at least 1 capital letter)
 
-### Story : 
+### Story : Account Management
 - As a user, I want to be able to view and update my account details
 
-Acceptance Criteria : Account Management
+Acceptance Criteria : 
 - Once successfully logged in, the user can go to their account details page
 - The user can update their email and password on that page
 - The users new password has to meet the password requirements (password length, characters and #'s, at least 1 capital letter)
