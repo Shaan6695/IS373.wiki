@@ -4,7 +4,7 @@ The initiative is to setup user registration and login for our website
 ## Epic : User Registration
 - Develop a way for users to register to the site
 
-### Story : 
+### Story : Registration Page
 - As a user, I want to be brought to the registration page to create an account
 
 Acceptance Criteria : 
@@ -18,7 +18,7 @@ Acceptance Criteria :
 ## Epic : User Login
 - Develop a way for users to login to the site
 
-### Story : 
+### Story : Login Page
 - As a user, I want to be able to login to the site once I have already been registered
 
 Acceptance Criteria : 
@@ -31,7 +31,7 @@ Acceptance Criteria :
 ### Story : 
 - As a user, I want to be able to reset my password
 
-Acceptance Criteria : 
+Acceptance Criteria : Reset Password
 - The user is brought to the reset password page
 - There is a field to enter their email they registered with 
 - The email will be sent to the user with instructions on how to reset their password
@@ -40,7 +40,7 @@ Acceptance Criteria :
 ### Story : 
 - As a user, I want to be able to view and update my account details
 
-Acceptance Criteria : 
+Acceptance Criteria : Account Management
 - Once successfully logged in, the user can go to their account details page
 - The user can update their email and password on that page
 - The users new password has to meet the password requirements (password length, characters and #'s, at least 1 capital letter)
