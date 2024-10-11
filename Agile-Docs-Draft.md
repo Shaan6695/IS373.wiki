@@ -1,3 +1,5 @@
+Persona - a student or end-user who has no prior knowledge or experience with information architecture 
+
 # Initiative - 
 As a user I want to be able to register and login to the system
 
@@ -14,6 +16,13 @@ Acceptance Criteria :
 - There will be a confirm password field to confirm the password the user entered is correct
 - The user will be informed of issues in registration (ex: password is too short, passwords do not match, invalid email address) 
 - The signup button is pressed once the user has entered all of their information correctly and they have successfully registered their account. 
+
+### Story : Username
+- As a user, I want to be able to enter my username
+
+Acceptance Criteria : 
+- The username has to be at least 4 characters long
+- The username cannot exceed 20 characters in length
 
 ## Epic : User Login
 - As a user, I want to login
