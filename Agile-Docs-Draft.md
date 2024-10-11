@@ -7,22 +7,40 @@ As a user I want to be able to register and login to the system
 - As a user I want to be able to register
 
 ### Story : Registration Page
-- As a user, I want to be brought to the registration page to create an account
+- As a user, I want to be brought to the registration page to create an account when I click the register button
 
 Acceptance Criteria : 
-- The user is brought to the registration page
-- There are fields to input their email and password
-- The password has to have both letters and numbers for better security and at least 1 capital letter
-- There will be a confirm password field to confirm the password the user entered is correct
-- The user will be informed of issues in registration (ex: password is too short, passwords do not match, invalid email address) 
-- The signup button is pressed once the user has entered all of their information correctly and they have successfully registered their account. 
+- In the user interface, there needs to be a page that directs the user to the registration page if they click the register button
+- The registration form loads with the fields email, username and password
+
+### Story : Email
+- As a user, I want to be able to enter my email for registration
+
+Acceptance Criteria : 
+- The email must not have been already registered in the database
+- The email must be a valid email address with the @ symbol
 
 ### Story : Username
-- As a user, I want to be able to enter my username
+- As a user, I want to be able to enter my username for registration
 
 Acceptance Criteria : 
 - The username has to be at least 4 characters long
 - The username cannot exceed 20 characters in length
+
+### Story : Password
+- As a user, I want to be able to enter my password for registration
+
+Acceptance Criteria : 
+- The password must be at least 8 characters long
+- The password must have numbers and characters
+- There must be at least 1 capital letter in the password
+
+### Story : Submit 
+- As a user, I want to be able to submit my registration information 
+
+Acceptance Criteria : 
+- Clicking the submit button adds the users information to the database and adds them as an existing member
+- Gives an error message if any of the fields in the registration page was entered incorrectly
 
 ## Epic : User Login
 - As a user, I want to login
@@ -31,11 +49,13 @@ Acceptance Criteria :
 - As a user, I want to be able to login to the site once I have already been registered
 
 Acceptance Criteria : 
-- The user is brought to the login page
-- There are fields to input their email and password that they registered with
-- The user will be informed of issues in their login (ex: incorrect password, incorrect email)
-- The user will be able to click on the reset password button if they forgot their password
-- The login button will direct the user to the site if all the correct login credentials were entered. 
+- In the user interface, there needs to be a page that directs the user to the login page
+
+### Story : Username 
+- As a user, I want to be able to enter my username that I registered
+
+Acceptance Criteria : 
+- The username credential must match what is already logged in the database of existing users
 
 ### Story : Reset Password
 - As a user, I want to be able to reset my password
